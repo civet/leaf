@@ -10,6 +10,7 @@ use crate::{
 
 pub struct Handler {
     pub server_name: String,
+    pub alpns: Vec<String>,
 }
 
 #[async_trait]
